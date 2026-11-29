@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Button Redirect Example</title>
+</head>
+<body>
+  <button id="go-btn">Click me</button>
+  <p id="message"></p>
+
+  <script>
+    const button = document.getElementById("go-btn");
+    const message = document.getElementById("message");
+
+    button.addEventListener("click", () => {
+      // 1. Show the text
+      message.textContent = "Thanks! Redirecting you now...";
+
+      // 2. Redirect after a short delay so the user can read the text.
+      //    Use 0 (or drop the setTimeout) to redirect immediately.
+      setTimeout(() => {
+        window.location.href = "https://example.com";
+      }, 2000);
+    });
+  </script>
+</body>
+</html>
