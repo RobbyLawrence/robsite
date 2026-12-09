@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sundance Associate Training Manual</title>
+<meta name="claude:search" content="A training manual for new associates of Sundance Consulting, a fictional logistics firm in the Battlestar Galactica universe, laid out as a formal consulting report on the web. Readers move through a title page, table of contents, foreword, eight numbered sections of values, procedures and case studies, and an afterword. White report sheets with serif headings, a navy accent, numbered exhibits, flowcharts and tier tables, with a sticky contents sidebar. Also an employee handbook, onboarding guide or technical writing portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
+<style>
+/* VOICE: formal consulting report, calm and exact.
+   IDEA: the Sundance formal report, bound as a manual: numbered sections, exhibits, shaded summary boxes.
+   PICTURE: the report sheet itself; exhibits (tables, decision trees, flowchart) carry each section.
+   COLOUR and TYPE: white sheets on a grey desk, ink #1B1F24, navy #1F3A5F, tier green/amber/red; Source Serif 4 + Source Sans 3.
+   LAYOUT: sticky contents column beside a column of 816px report sheets; one column below 1000px. */
+:root{color-scheme:light dark;
+--desk:light-dark(#E4E7EB,#0E1114);--sheet:light-dark(#FFFFFF,#171B20);--ink:light-dark(#1B1F24,#E5E8EC);--grey:light-dark(#59606A,#A3AAB3);
+--rule:light-dark(#B9C0C8,#3A424C);--navy:light-dark(#1F3A5F,#9DB8DC);--shade:light-dark(#F1F3F6,#1F252C);--tint:light-dark(#DCE3EC,#25303D);
+--green:#3F6E4E;--amber:#C9962E;--red:light-dark(#9E2B25,#D9645C);--redfill:#9E2B25;--onnavy:light-dark(#FFFFFF,#0E1114);
+--serif:'Source Serif 4',Georgia,'Times New Roman',serif;--sans:'Source Sans 3','Helvetica Neue',Arial,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--desk);color:var(--ink);font:16px/1.6 var(--serif);overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:600;text-wrap:balance;margin:0}
+p{margin:0}
+a{color:var(--navy)}
+.lab{font-family:var(--sans);font-size:13px;line-height:17px;font-weight:700;letter-spacing:1px;color:var(--navy);text-transform:uppercase}
+.sans{font-family:var(--sans)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.run{position:sticky;top:0;z-index:5;background:var(--sheet);border-bottom:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(3vw,16px);font:11.5px/14px var(--sans)}
+.run .brand{display:flex;align-items:center;gap:9px;text-decoration:none}
+.run img{width:24px;height:24px}
+.run b{font-weight:700;letter-spacing:2px;color:var(--navy)}
+.run span{color:var(--grey);text-align:right}
+.wrap{display:grid;grid-template-columns:250px minmax(0,816px);gap:36px;justify-content:center;padding:28px max(3vw,16px) 64px}
+.toc{position:sticky;top:64px;align-self:start;max-height:calc(100vh - 84px);overflow:auto;font:14px/1.35 var(--sans);padding-right:4px}
+.toc .lab{font-size:12px;margin:0 0 10px}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc li.part{margin:14px 0 4px;font-size:11.5px;font-weight:700;letter-spacing:1px;color:var(--grey);text-transform:uppercase}
+.toc a{display:flex;gap:8px;padding:5px 8px;border-left:2px solid transparent;color:var(--ink);text-decoration:none}
+.toc a:hover{background:var(--sheet)}
+.toc a.on{border-left-color:var(--navy);background:var(--sheet);color:var(--navy);font-weight:600}
+.toc a i{font-style:normal;width:18px;flex:none;color:var(--grey)}
+.mtoc{display:none}
+@media (max-width:1000px){
+ .wrap{grid-template-columns:minmax(0,816px);padding-top:0}
+ .toc{display:none}
+ .mtoc{display:flex;gap:6px;overflow-x:auto;padding:10px max(3vw,16px);margin:0 calc(-1*max(3vw,16px));border-bottom:1px solid var(--rule);background:var(--desk);font:13.5px/1 var(--sans)}
+ .mtoc a{flex:none;padding:10px 12px;min-height:40px;border:1px solid var(--rule);background:var(--sheet);color:var(--ink);text-decoration:none}
+}
+@media (max-width:600px){.run span{display:none}}
+</style>
+<header class="run">
+ <a class="brand" href="#cover"><img src="sundance-logo.png" alt=""><b>SUNDANCE CONSULTING</b></a>
+ <span>Associate Training Manual · Ref. SC-TM/001 · CONFIDENTIAL</span>
+</header>
+
+<div class="wrap">
+<nav class="toc" aria-label="Contents">
+ <p class="lab">Contents</p>
+ <ol>
+  <li><a href="#cover"><i></i>Title page</a></li>
+  <li><a href="#contents"><i></i>Table of contents</a></li>
+  <li><a href="#foreword"><i></i>Foreword</a></li>
+  <li><a href="#how-to-read"><i></i>How to read this manual</a></li>
+  <li class="part">Part I · Who we are</li>
+  <li><a href="#mission"><i>1</i>Mission and our mark</a></li>
+  <li><a href="#code"><i>2</i>The Sundance Code</a></li>
+  <li class="part">Part II · Procedures</li>
+  <li><a href="#intake"><i>3</i>Client intake</a></li>
+  <li><a href="#consolidation"><i>4</i>Consolidating intake records</a></li>
+  <li><a href="#network"><i>5</i>Network hygiene</a></li>
+  <li class="part">Part III · Casework</li>
+  <li><a href="#audit"><i>6</i>Fleet risk audit</a></li>
+  <li><a href="#olympic"><i>7</i>Olympic Carrier review</a></li>
+  <li><a href="#rationing"><i>8</i>Fleet rationing analysis</a></li>
+  <li class="part">Closing</li>
+  <li><a href="#afterword"><i></i>Afterword</a></li>
+  <li><a href="#appendix"><i></i>Appendix</a></li>
+ </ol>
+</nav>
+
+<main>
+<nav class="mtoc" aria-label="Sections">
+ <a href="#contents">Contents</a><a href="#foreword">Foreword</a><a href="#mission">1 Mission</a><a href="#code">2 Code</a><a href="#intake">3 Intake</a><a href="#consolidation">4 Consolidation</a><a href="#network">5 Networks</a><a href="#audit">6 Audit</a><a href="#olympic">7 Olympic Carrier</a><a href="#rationing">8 Rationing</a><a href="#afterword">Afterword</a><a href="#appendix">Appendix</a>
+</nav>
+
+<style>
+.sheet{position:relative;background:var(--sheet);margin:0 0 28px;padding:52px 72px 64px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 6px 24px rgba(0,0,0,.06);display:flex;flex-direction:column;gap:14px}
+.sheet>.foot{position:absolute;left:72px;right:72px;bottom:22px;border-top:1px solid var(--rule);padding-top:6px;display:flex;justify-content:space-between;gap:12px;font:11.5px/14px var(--sans);color:var(--grey)}
+.sec{font-size:clamp(24px,3.4vw,30px);line-height:1.15;color:var(--navy);padding-bottom:8px;border-bottom:2px solid var(--navy)}
+.sec .n{display:inline-block;min-width:1.6em}
+.kicker{font:700 12px/16px var(--sans);letter-spacing:1.5px;color:var(--grey);text-transform:uppercase;margin-bottom:-6px}
+h3{font-size:19px;line-height:1.3;margin-top:10px}
+.lead{font-size:17px;line-height:1.55;color:var(--ink)}
+.box{background:var(--shade);border-top:3px solid var(--navy);padding:14px 18px 16px;display:flex;flex-direction:column;gap:10px}
+.box .big{font-size:17px;line-height:1.45;font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;font-size:15px;line-height:1.5}
+.cols>div{display:flex;flex-direction:column;gap:5px}
+.cols .lab{font-size:12px}
+.notice{border:1px solid var(--rule);border-left:3px solid var(--navy);padding:12px 16px;font-size:15px;line-height:1.5;display:flex;flex-direction:column;gap:6px}
+.notice .lab{font-size:12px}
+.ex{border-top:2px solid var(--navy);padding-top:9px;display:flex;flex-direction:column;gap:10px}
+.ex .cap{font:13.5px/18px var(--sans)}
+.ex .cap b:first-child{font-weight:700;letter-spacing:1px;color:var(--navy);margin-right:8px}
+.ex .src{font:12.5px/16px var(--sans);color:var(--grey)}
+table{border-collapse:collapse;width:100%;font:14px/19px var(--sans)}
+th{text-align:left;font-weight:700;font-size:13px;padding:6px 9px;border-bottom:1.5px solid var(--ink);vertical-align:bottom}
+td{padding:7px 9px;border-bottom:1px solid var(--rule);vertical-align:top}
+td.c,th.c{text-align:center}
+.tag{display:inline-block;font:700 10.5px/14px var(--sans);letter-spacing:1px;padding:2px 7px;white-space:nowrap;vertical-align:1px}
+.req{background:var(--navy);color:var(--onnavy)}
+.disc{border:1.5px solid var(--navy);color:var(--navy);padding:1px 6px}
+.t-g{background:var(--green);color:#fff}.t-a{background:var(--amber);color:#1B1F24}.t-r{background:var(--redfill);color:#fff}.t-b{background:#1B1F24;color:#fff;outline:1px solid var(--rule)}
+.xref{font-family:var(--sans);font-size:.92em;white-space:nowrap}
+ul.tight,ol.tight{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:6px}
+.sign{margin-top:6px;display:flex;flex-direction:column;gap:2px}
+.sign .who{font-weight:600}
+.sign .role{font:14px/19px var(--sans);color:var(--grey)}
+@media (max-width:700px){
+ .sheet{padding:32px 20px 60px}
+ .sheet>.foot{left:20px;right:20px}
+ .sheet>.foot span:first-child{display:none}
+}
+@media (max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--grey)}.stack td:empty{display:none}}
+@media print{
+ body{background:#fff}.run,.toc,.mtoc{display:none}.wrap{display:block;padding:0}
+ .sheet{box-shadow:none;margin:0;break-after:page;padding:40px 56px 64px}
+ .sheet>.foot{left:56px;right:56px}
+}
+</style>
+
+<!-- ============ TITLE PAGE ============ -->
+<style>
+.cover{min-height:min(1056px,100vh);justify-content:space-between;gap:28px}
+.cover .top{display:flex;flex-direction:column;gap:26px;padding-top:28px}
+.cover .mark{display:flex;align-items:center;gap:14px;font:700 14px/18px var(--sans);letter-spacing:3px;color:var(--navy)}
+.cover .mark img{width:64px;height:64px}
+.cover h1{font-size:clamp(36px,6vw,52px);line-height:1.05}
+.cover .sub{font-size:19px;line-height:1.45;color:var(--grey);max-width:34em}
+.meta{border-top:2px solid var(--navy);border-bottom:1px solid var(--rule);padding:11px 0;display:grid;grid-template-columns:96px minmax(0,1fr) 84px minmax(0,1fr);gap:6px 12px;font:14px/19px var(--sans)}
+.meta dt{color:var(--grey)}.meta dd{margin:0}
+@media (max-width:600px){.meta{grid-template-columns:96px minmax(0,1fr)}}
+.cover .big-mark{align-self:center;width:min(300px,60%);aspect-ratio:1;opacity:.95}
+.cover .student{font:13px/18px var(--sans);color:var(--grey);border-top:1px solid var(--rule);padding-top:8px}
+</style>
+<section class="sheet cover" id="cover" aria-label="Title page">
+ <div class="top">
+  <div class="mark"><img src="sundance-logo.png" alt="">SUNDANCE CONSULTING</div>
+  <div style="display:flex;flex-direction:column;gap:12px">
+   <h1>Associate Training Manual</h1>
+   <p class="sub">What we stand for, how we work, and what our work looks like: a guide for associates in their first weeks with the firm.</p>
+  </div>
+  <dl class="meta">
+   <dt>Issued to</dt><dd><b>New associates</b><br>All practices</dd>
+   <dt>Issued by</dt><dd><b>The Senior Partners</b><br>Office of Associate Development</dd>
+   <dt>Edition</dt><dd>First edition<br>Day 40 after the Fall</dd>
+   <dt>Reference</dt><dd>SC-TM/001<br>Confidential</dd>
+  </dl>
+ </div>
+ <img class="big-mark" src="sundance-logo.png" alt="The Sundance Consulting mark: the head of an iron giant in a black circle, with beams of light from one eye.">
+ <p class="student">Robby Lawrence · ENGL 360 · Final Manual · Fall 2026</p>
+</section>
+
+<!-- ============ CONTENTS ============ -->
+<style>
+.contents{display:flex;flex-direction:column;gap:4px;font:16px/1.4 var(--sans)}
+.contents .pt{font:700 12px/16px var(--sans);letter-spacing:1.5px;color:var(--grey);text-transform:uppercase;margin:16px 0 4px}
+.contents a{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:4px 6px;padding:8px 0;border-bottom:1px solid var(--rule);color:var(--ink);text-decoration:none}
+.contents a:hover .t{color:var(--navy);text-decoration:underline}
+.contents .n{font-weight:700;color:var(--navy)}
+.contents .t{font-weight:600}
+.contents .d{grid-column:2;font-size:14px;color:var(--grey)}
+</style>
+<section class="sheet" id="contents" aria-labelledby="contents-h">
+ <h2 class="sec" id="contents-h">Table of Contents</h2>
+ <div class="contents">
+  <a href="#foreword"><span class="n"></span><span class="t">Foreword</span><span class="d">Why Sundance exists, who this manual is for, and what you will be able to do by the end.</span></a>
+  <a href="#how-to-read"><span class="n"></span><span class="t">How to Read This Manual</span><span class="d">Exhibits, cross-references, confidence ratings, and the difference between required steps and judgment calls.</span></a>
+  <p class="pt">Part I · Who We Are</p>
+  <a href="#mission"><span class="n">1</span><span class="t">Mission and Our Mark</span><span class="d">The mission statement, the Sundance Maxims, and what our mark means.</span></a>
+  <a href="#code"><span class="n">2</span><span class="t">The Sundance Code</span><span class="d">The three articles every associate keeps in mind, and where each shows up in daily work.</span></a>
+  <p class="pt">Part II · Procedures</p>
+  <a href="#intake"><span class="n">3</span><span class="t">Client Intake</span><span class="d">Meeting a new client with SMILE, and recording the meeting on Form SC-&#8288;12.</span></a>
+  <a href="#consolidation"><span class="n">4</span><span class="t">Consolidating Intake Records</span><span class="d">How several SC-&#8288;12 forms become one master record, step by step.</span></a>
+  <a href="#network"><span class="n">5</span><span class="t">Network Hygiene</span><span class="d">Why clean systems stay clean, and what to do when someone proposes connecting them.</span></a>
+  <p class="pt">Part III · Casework</p>
+  <a href="#audit"><span class="n">6</span><span class="t">Case Study: Fleet Risk Audit</span><span class="d">Our first engagement with Galactica: three risks, ranked by urgency.</span></a>
+  <a href="#olympic"><span class="n">7</span><span class="t">Case Study: The Olympic Carrier Decision</span><span class="d">Reviewing a decision by its process, not its outcome.</span></a>
+  <a href="#rationing"><span class="n">8</span><span class="t">Case Study: Fleet Rationing Analysis</span><span class="d">A full formal recommendation to the President, condensed, with notes on what to study.</span></a>
+  <p class="pt">Closing</p>
+  <a href="#afterword"><span class="n"></span><span class="t">Afterword: The Standing Choice</span><span class="d">Where to go from here.</span></a>
+  <a href="#appendix"><span class="n"></span><span class="t">Appendix: AI Acknowledgement</span><span class="d">How this manual was prepared.</span></a>
+ </div>
+ <div class="foot"><span>Sundance Consulting · Associate Training Manual · Ref. SC-TM/001</span><span>Contents</span></div>
+</section>
+
+<!-- ============ FOREWORD ============ -->
+<section class="sheet" id="foreword" aria-labelledby="fw-h">
+ <h2 class="sec" id="fw-h">Foreword</h2>
+ <p>To the new associate,</p>
+ <p>Welcome to Sundance. You join us at the hardest moment in human history. Forty days ago the Twelve Colonies fell. Fewer than fifty thousand survivors now travel in a ragtag Fleet with no home, no prospect of resupply, and an enemy that may look exactly like any one of us.</p>
+ <p>Every day, the Fleet's leaders make decisions that decide who lives: how much water each person drinks, which ship is trusted, whether a vessel that has gone quiet is fired upon. Too often those decisions are made by exhausted officers, on a single source, with no procedure to fall back on. <b>Sundance exists to bring method to those decisions.</b> We provide logistics analysis, network security, supply chain planning, and strategic forecasting to any ship or crew that asks.</p>
+ <p>This manual is written for you: an associate in your first weeks with the firm, whatever practice you have joined and whatever life you led before. It assumes you are capable. It does not assume you already know how we work.</p>
+ <div class="box" aria-label="This manual at a glance">
+  <div class="lab">This manual at a glance</div>
+  <div class="big">By the end of this manual you should be able to explain what Sundance stands for, carry out our core procedures without supervision, and recognize sound Sundance analysis when you see it.</div>
+  <div class="cols">
+   <div><div class="lab">Part I · Who we are</div><div>Our mission and the Code. Read this first; everything else depends on it.</div></div>
+   <div><div class="lab">Part II · Procedures</div><div>Client intake, record consolidation, and network hygiene. These are the steps you will follow on your own.</div></div>
+   <div><div class="lab">Part III · Casework</div><div>Three past engagements, each annotated to show how the Code and the procedures look in finished work.</div></div>
+  </div>
+ </div>
+ <p>Treat this manual as you would any client record. Keep it on your person or locked away, and never leave it aboard a client's vessel.</p>
+ <div class="sign"><span>With welcome,</span><span class="who">The Senior Partners</span><span class="role">Sundance Consulting</span></div>
+ <div class="foot"><span>Sundance Consulting · Associate Training Manual · Ref. SC-TM/001</span><span>Foreword</span></div>
+</section>
+
+<!-- ============ HOW TO READ ============ -->
+<section class="sheet" id="how-to-read" aria-labelledby="htr-h">
+ <h2 class="sec" id="htr-h">How to Read This Manual</h2>
+ <p>Sundance writes its manuals the way it writes its client reports, so that learning to read one teaches you to write the other. Four conventions run through every section.</p>
+ <h3>Sections and cross-references</h3>
+ <p>The manual has eight numbered sections in three parts. Subsections carry two numbers, such as 3.2. When one section depends on another, you will see a cross-reference such as <a class="xref" href="#code">see §2</a>; follow it if the idea is new to you.</p>
+ <h3>Exhibits</h3>
+ <p>Every table, chart, and diagram is a numbered Exhibit. A source line under each one tells you where its information came from and how confident we are in it: High, Medium, or Low. We rate confidence because the Code requires us to disclose uncertain findings <a class="xref" href="#code">see §2.2</a>.</p>
+ <h3>Required steps and judgment calls</h3>
+ <p>Some instructions are firm policy and some are left to you. Each procedure step is labeled so you never have to guess which is which.</p>
+ <div class="ex">
+  <div class="cap"><b>EXHIBIT 1</b>Conventions used in this manual</div>
+  <table class="stack">
+   <thead><tr><th style="width:34%">Label</th><th>Meaning</th></tr></thead>
+   <tbody>
+    <tr><td><span class="tag req">REQUIRED</span></td><td>Firm policy. Follow it every time, without exception. If you cannot, stop and speak to a senior partner.</td></tr>
+    <tr><td><span class="tag disc">AT YOUR DISCRETION</span></td><td>A judgment call. The manual gives our advice; you decide how to apply it to the client in front of you.</td></tr>
+    <tr><td><span class="tag t-g">GREEN</span> <span class="tag t-a">AMBER</span> <span class="tag t-r">RED</span> <span class="tag t-b">FLOOR BREACH</span></td><td>Supply tiers, by days of supply remaining. Used in casework <a class="xref" href="#rationing">see §8.3</a>.</td></tr>
+    <tr><td><b>R1, R2, …</b></td><td>Numbered recommendations in a client report, so a client can approve or reject each one by number.</td></tr>
+   </tbody>
+  </table>
+ </div>
+ <h3>Reading order</h3>
+ <p>Read Part I in full before your first client meeting. Keep Part II at hand as a reference during your first engagements. Read Part III once, and return to it when you write your first report.</p>
+ <div class="foot"><span>Sundance Consulting · Associate Training Manual · Ref. SC-TM/001</span><span>How to read</span></div>
+</section>
+
+<!-- ============ 1 MISSION ============ -->
+<style>
+.markex{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;align-items:center}
+.markex img{width:150px;height:150px}
+.markex dl{margin:0;display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.5}
+.markex dt{font:700 13px/17px var(--sans);color:var(--navy)}
+.markex dd{margin:0}
+@media (max-width:520px){.markex{grid-template-columns:1fr}.markex img{width:110px;height:110px}}
+.maxims{display:flex;flex-direction:column;gap:8px;counter-reset:m}
+.maxims div{display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;font-size:16px;line-height:1.5}
+.maxims div::before{counter-increment:m;content:counter(m);font:700 14px/24px var(--sans);color:var(--navy)}
+</style>
+<section class="sheet" id="mission" aria-labelledby="m-h">
+ <p class="kicker">Part I · Who we are</p>
+ <h2 class="sec" id="m-h"><span class="n">1</span>Mission and Our Mark</h2>
+ <p class="lead">Before you learn how Sundance works, you should know why it exists. This section gives the mission statement every client sees, the Maxims behind it, and the meaning of the mark on every page of our records.</p>
+ <h3>1.1&nbsp;&nbsp;Mission statement</h3>
+ <div class="box">
+  <p>Sundance Consulting was built by survivors, for survivors. Like every survivor across the Twelve Colonies, we lost our homes, families, and entire worlds when the Cylons attacked. We believe that being human means something, and have never been prouder to say so.</p>
+  <p>Sundance Consulting was formed for a single simple purpose: to help humanity endure and win the war against the Cylons. We provide logistics analysis, network security, supply chain planning, and strategic forecasting to any ship or crew that may need it. We only hope that our services may result in the persistence of the human race.</p>
+  <p>Our associates come from every walk of Colonial life, and have joined the firm for many reasons. We don't ask what these reasons are, only that every associate chooses to fight every day for humankind.</p>
+ </div>
+ <h3>1.2&nbsp;&nbsp;The Sundance Maxims</h3>
+ <p>The mission statement closes with three Maxims. Every associate, from analyst to accountant, is expected to know them by heart. The Code in <a class="xref" href="#code">§2</a> expands each one into a working rule.</p>
+ <div class="maxims">
+  <div><span><b>All humans deserve to live,</b> regardless of their actions.</span></div>
+  <div><span><b>We will never offer advice</b> that we wouldn't willingly take ourselves.</span></div>
+  <div><span><b>Whatever we once were,</b> we are defined by what we choose to align ourselves with now.</span></div>
+ </div>
+ <h3>1.3&nbsp;&nbsp;Our mark</h3>
+ <div class="ex">
+  <div class="cap"><b>EXHIBIT 2</b>The Sundance mark and what it stands for</div>
+  <div class="markex">
+   <img src="sundance-logo.png" alt="The Sundance mark: an iron giant's head in a black circle, with beams of light from one eye.">
+   <dl>
+    <div><dt>The giant</dt><dd>The head is drawn from an old story about a giant iron machine: curious, compassionate, and in the end willing to sacrifice itself for the people around it. Like the giant, we put the well-being of those we serve above our own.</dd></div>
+    <div><dt>The light</dt><dd>The beams from the giant's eye recall a lighthouse. Sundance aims to be a light of reason and calm in the storm of this war.</dd></div>
+   </dl>
+  </div>
+ </div>
+ <div class="foot"><span>Sundance Consulting · Associate Training Manual · Ref. SC-TM/001</span><span>Section 1</span></div>
+</section>
+
+<!-- ============ 2 CODE ============ -->
+<section class="sheet" id="code" aria-labelledby="c-h">
+ <p class="kicker">Part I · Who we are</p>
+ <h2 class="sec" id="c-h"><span class="n">2</span>The Sundance Code</h2>
+ <p class="lead">Sundance exists so that humanity may continue living. Each associate keeps this Code in mind as they make their decisions; without it, we are lost and wayward in a storm of doubt.</p>
+ <h3>2.1&nbsp;&nbsp;Life and Spirit</h3>
+ <p>We recognize that all human beings deserve to live, regardless of what they may have done in their life. Humanity's stories, music, art and inventions are dying throughout the galaxy, and this creativity is much too valuable to be snuffed out. Sundance analysts will always strive to keep this spirit alive in whatever situation they are engaging in.</p>
+ <p><span class="tag req">REQUIRED</span>&nbsp; In any circumstance in which human lives will be lost, the submitting analyst must explicitly state this risk after weighing it against all other possibilities.</p>
+ <h3>2.2&nbsp;&nbsp;Honest and Valuable Counsel</h3>
+ <p>Our goal always remains to assist. We will never offer advice that we would not take ourselves. Although our past lives may stay private, our counsel will never bend. We report the truth precisely as we find it.</p>
+ <p><span class="tag req">REQUIRED</span>&nbsp; Any uncertain finding must be disclosed as such when debriefing a client.</p>
+ <h3>2.3&nbsp;&nbsp;The Standing Choice</h3>
+ <p>Whatever we once were, we are defined today by our daily Standing Choice: a voluntary commitment, renewed each morning, leaving behind all we previously knew. Every member of Sundance staff is united under the goal to assist humanity in enduring, sharing in a community otherwise left behind. We have seen these things happen before. We hold the light high so that it does not happen again.</p>
+ <div class="ex">
+  <div class="cap"><b>EXHIBIT 3</b>The Code at work: where each article appears in this manual</div>
+  <table class="stack">
+   <thead><tr><th style="width:24%">Article</th><th>What it requires of you</th><th style="width:30%">Where you will see it</th></tr></thead>
+   <tbody>
+    <tr><td><b>Life and Spirit</b></td><td>Never recommend a course that abandons anyone; state every risk to life in writing.</td><td>The survival floor and the Statement of Risk to Life <a class="xref" href="#rationing">§8</a></td></tr>
+    <tr><td><b>Honest and Valuable Counsel</b></td><td>Rate your confidence; never present a guess as a fact; take your own advice.</td><td>Confidence fields on Form SC-&#8288;12 <a class="xref" href="#intake">§3</a>; the second-source rule <a class="xref" href="#consolidation">§4</a></td></tr>
+    <tr><td><b>The Standing Choice</b></td><td>Renew your commitment to the firm and to humanity each day.</td><td>Reporting a Legacy Contact <a class="xref" href="#consolidation">§4.1, step 6</a>; the Afterword</td></tr>
+   </tbody>
+  </table>
+ </div>
+ <div class="foot"><span>Sundance Consulting · Associate Training Manual · Ref. SC-TM/001</span><span>Section 2</span></div>
+</section>
+
+<!-- ============ 4 INTAKE ============ -->
+<style>
+.smile{display:flex;flex-direction:column;gap:0}
+.smile>div{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.smile>div:last-child{border-bottom:0}
+.smile .L{width:52px;height:52px;background:var(--navy);color:var(--onnavy);display:grid;place-items:center;font:700 28px/1 var(--serif)}
+.smile .h{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font:700 16px/22px var(--sans)}
+.smile p{font-size:15.5px;line-height:1.5;margin-top:3px}
+</style>
+<section class="sheet" id="intake" aria-labelledby="i-h">
+ <p class="kicker">Part II · Procedures</p>
+ <h2 class="sec" id="i-h"><span class="n">3</span>Client Intake</h2>
+ <p class="lead">Every Sundance associate will eventually complete a client intake. It is one of the most important procedures in the firm: it is how we become acquainted with a new client and learn their situation. This section covers the meeting itself (3.1) and the form you complete during it (3.2).</p>
+ <div class="notice"><div class="lab">Before you begin</div><div><b>You will need:</b> a blank Form SC-&#8288;12 (Client Intake Record), found in any Sundance filing cabinet, and a Sundance courier envelope. <b>You are done when</b> the sealed SC-&#8288;12 is in the records courier's hands.</div></div>
+ <h3>3.1&nbsp;&nbsp;Meeting the client: SMILE</h3>
+ <p>When introducing yourself to a new client, remember to SMILE.</p>
+ <div class="ex">
+  <div class="cap"><b>EXHIBIT 4</b>The SMILE intake method</div>
+  <div class="smile">
+   <div><div class="L" aria-hidden="true">S</div><div><div class="h">Survey <span class="tag disc">AT YOUR DISCRETION</span></div><p>Learn what you can about the vessel before you meet your client. Knowing the client beforehand will make you seem more personable. <b>Always bring a blank SC-&#8288;12.</b></p></div></div>
+   <div><div class="L" aria-hidden="true">M</div><div><div class="h">Manage your time <span class="tag disc">AT YOUR DISCRETION</span></div><p>Your time aboard a vessel during intake is limited. Make the most of it: meet the officers, and audit the FTL drive and the weapons bay while you are physically present.</p></div></div>
+   <div><div class="L" aria-hidden="true">I</div><div><div class="h">Inquire <span class="tag disc">AT YOUR DISCRETION</span></div><p>A client can only answer the questions they are asked. Remain inquisitive, and let the client describe the problem in their own words.</p></div></div>
+   <div><div class="L" aria-hidden="true">L</div><div><div class="h">Log <span class="tag req">REQUIRED</span></div><p>Form SC-&#8288;12 is designed to collect everything disclosed in the meeting. Record each piece of information on the form as soon as it is mentioned.</p></div></div>
+   <div><div class="L" aria-hidden="true">E</div><div><div class="h">Encourage <span class="tag disc">AT YOUR DISCRETION</span></div><p>Clients should know they are in good hands. Reassure them that our analysts will work nonstop on a solution as soon as their engagement is approved.</p></div></div>
+  </div>
+ </div>
+ <h3>3.2&nbsp;&nbsp;Recording the meeting: Form SC-&#8288;12</h3>
+ <p>Form SC-&#8288;12 records everything Sundance needs to take on a new client. It is a paper record only: Sundance does not keep client records on any networked system <a class="xref" href="#network">see §5</a>.</p>
+ <div class="ex">
+  <div class="cap"><b>EXHIBIT 5</b>Form SC-&#8288;12 at a glance, part by part</div>
+  <table class="stack">
+   <thead><tr><th style="width:24%">Part of the form</th><th>What it records</th><th style="width:28%">Required fields</th></tr></thead>
+   <tbody>
+    <tr><td><b>Engagement Details</b></td><td>Date and place of the meeting; lead associate; any second associate present.</td><td>Date; lead associate</td></tr>
+    <tr><td><b>Client Information</b></td><td>Vessel or organization; vessel type; point of contact, rank, and how to reach them; whether the contact can approve our work.</td><td>Vessel; type; contact; how to reach</td></tr>
+    <tr><td><b>Vessel Status</b></td><td>Persons aboard; FTL drive; overall condition; whether the ship's computers are networked; security screening; reserves of water, food, medical supplies, and spare parts, each with daily use, days remaining, and a confidence rating.</td><td>Persons aboard; water; food</td></tr>
+    <tr><td><b>Services Requested</b></td><td>Services needed; the client's description of the problem and any proposed solution; deadline; urgency (Routine, Priority, or Emergency).</td><td>Services; deadline; urgency</td></tr>
+    <tr><td><b>Associate Assessment</b></td><td>Completed after the client has left the room: first observations, overall confidence, and which findings are uncertain.</td><td>None, but complete it every time</td></tr>
+    <tr><td><b>Signatures and Filing</b></td><td>Client representative, lead associate, and records-office reviewer.</td><td>All three signatures</td></tr>
+   </tbody>
+  </table>
+  <div class="src">Source: Form SC-&#8288;12, Client Intake Record (Sundance records office).</div>
+ </div>
+ <h3>3.3&nbsp;&nbsp;Completing and filing the form</h3>
+ <ul class="tight">
+  <li><span class="tag req">REQUIRED</span>&nbsp; Write clearly and record the client's responses exactly.</li>
+  <li><span class="tag req">REQUIRED</span>&nbsp; Never leave a required field (marked with an asterisk) blank. If a question goes unanswered, write UNKNOWN.</li>
+  <li><span class="tag req">REQUIRED</span>&nbsp; Keep no copies aboard the client's vessel. Seal the original in a Sundance courier envelope and hand it to the records courier within one day.</li>
+  <li><span class="tag disc">AT YOUR DISCRETION</span>&nbsp; Bring a second associate when the vessel is large or the client is new to us; a second witness strengthens the record <a class="xref" href="#consolidation">§4</a>.</li>
+ </ul>
+ <p>The completed SC-&#8288;12 goes to the nearest Sundance processing facility, where analysts decide whether the firm can assist the prospective client. That decision is the subject of the next section.</p>
+ <div class="foot"><span>Sundance Consulting · Associate Training Manual · Ref. SC-TM/001</span><span>Section 3</span></div>
+</section>
+
+<!-- ============ 5 CONSOLIDATION ============ -->
+<style>
+.flow{display:block;background:#fff;border:1px solid var(--rule);padding:8px}
+.flow img{display:block;width:100%;height:auto}
+.steps{counter-reset:s;display:flex;flex-direction:column;gap:0;margin:0;padding:0;list-style:none}
+.steps li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:15.5px;line-height:1.5}
+.steps li::before{counter-increment:s;content:counter(s);font:700 15px/26px var(--sans);color:var(--onnavy);background:var(--navy);width:26px;height:26px;text-align:center}
+.steps .who{font:700 12px/16px var(--sans);letter-spacing:1px;color:var(--grey);text-transform:uppercase;display:block}
+.lanes{display:flex;flex-wrap:wrap;gap:8px 18px;font:13.5px/18px var(--sans)}
+.lanes span{display:inline-flex;align-items:center;gap:7px}
+.lanes i{width:14px;height:14px;display:inline-block;border:1px solid var(--rule)}
+</style>
+<section class="sheet" id="consolidation" aria-labelledby="co-h">
+ <p class="kicker">Part II · Procedures</p>
+ <h2 class="sec" id="co-h"><span class="n">4</span>Consolidating Intake Records</h2>
+ <p class="lead">A single vessel often produces several SC-&#8288;12 forms: different associates, different visits, different contacts. This section shows how those forms become one master SC-&#8288;12, including how to settle forms that disagree, and how the firm decides whether to take the client.</p>
+ <p>Three people share this work. The <b>records office</b> logs forms as they arrive; the <b>analyst</b> compares and corroborates them; a <b>senior partner</b> makes every decision that carries risk. Exhibit 6 shows the whole process; the numbered walkthrough after it takes you through it one step at a time.</p>
+ <div class="ex">
+  <div class="cap"><b>EXHIBIT 6</b>SC-&#8288;12 consolidation flowchart</div>
+  <div class="lanes" aria-label="How to read the flowchart">
+   <span><i style="background:#EAF0F8"></i>Left lane: records office</span>
+   <span><i style="background:#E4F2EC"></i>Middle lane: analyst</span>
+   <span><i style="background:#FBEDE2"></i>Right lane: senior partner</span>
+   <span>Ovals start or end · rectangles are actions · diamonds are decisions · dashed arrows apply only in some cases</span>
+  </div>
+  <a class="flow" href="sc12-flowchart.webp" target="_blank" rel="noopener"><img src="sc12-flowchart.webp" width="1500" height="2832" loading="lazy" alt="Flowchart in three lanes. Records office logs each SC-12 and flags single-source vessels. Analyst checks urgency, escalating emergencies; compares objective fields, copying High-confidence entries or requesting a follow-up visit; corroborates subjective observations; checks the contact's authority; and checks risk to Sundance. Senior partner decides on elevated risk, then whether Sundance can assist, ending in acceptance or a decline notice by courier."></a>
+  <div class="src">Select the flowchart to open it full size. Source: Sundance records office.</div>
+ </div>
+ <h3>4.1&nbsp;&nbsp;Walkthrough</h3>
+ <ol class="steps">
+  <li><div><span class="who">Records office</span><b>Log each form.</b> Every SC-&#8288;12 that arrives by courier receives a record number. If only one form exists for the vessel, flag the record as <i>single-source</i>.</div></li>
+  <li><div><span class="who">Analyst</span><b>Check urgency on every form.</b> <span class="tag req">REQUIRED</span> If any form is marked Emergency, escalate to a senior partner immediately, before doing anything else.</div></li>
+  <li><div><span class="who">Analyst</span><b>Compare objective fields</b>: headcount, reserves, vessel type. Where forms disagree, copy only the High-confidence entries into the master SC-&#8288;12 and log the remaining discrepancies. If no entry is rated High, a senior partner authorizes a follow-up visit.</div></li>
+  <li><div><span class="who">Analyst</span><b>Corroborate subjective evidence.</b> <span class="tag req">REQUIRED</span> Record an observation as a finding only if a second source supports it; otherwise note it as uncorroborated. This rule exists because of decisions like the one reviewed in <a class="xref" href="#olympic">§7</a>.</div></li>
+  <li><div><span class="who">Analyst → records office</span><b>Confirm authority.</b> If the client's contact cannot approve our work, or we do not know, the records office requests contact with the vessel's leader.</div></li>
+  <li><div><span class="who">Analyst → senior partner</span><b>Check the risk to Sundance.</b> Risk to Organization (RTO) is the risk that the firm's true nature is discovered, by humans or by Cylons, and small risks compound over time. A networked ship, security screening at boarding, a Close Client Relationship (CCR: any personal, romantic, or familial bond between an associate and the client's people), or a Legacy Contact (LC: any attempt at contact from a member of an associate's former organization) all raise it. <span class="tag req">REQUIRED</span> Report every LC and every CCR to a senior partner at once, and never respond to an LC on your own. If RTO is elevated, a senior partner decides whether the risk is acceptable; if it is not, the engagement is declined.</div></li>
+  <li><div><span class="who">Analyst → senior partner</span><b>Compile the master SC-&#8288;12 and decide.</b> The senior partner either accepts the client and assigns analysts, or the records office sends a decline notice by courier.</div></li>
+ </ol>
+ <div class="foot"><span>Sundance Consulting · Associate Training Manual · Ref. SC-TM/001</span><span>Section 4</span></div>
+</section>
+
+<!-- ============ 6 NETWORK ============ -->
+<style>
+.netfig{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;align-items:center}
+.netfig svg{width:100%;height:auto;display:block}
+.facts{display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.5}
+.facts b{display:block;font:700 14px/18px var(--sans);color:var(--navy)}
+@media (max-width:560px){.netfig{grid-template-columns:1fr}}
+.dec{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1.2fr);gap:10px 0;align-items:stretch;font:14.5px/19px var(--sans)}
+.dec .q{grid-row:span 2;background:var(--tint);color:var(--navy);font-weight:700;display:grid;place-items:center;text-align:center;padding:16px;font-size:16px}
+.dec .arr{display:grid;place-items:center;font-weight:700;font-size:12.5px;color:var(--grey)}
+.dec .yes{background:var(--redfill);color:#fff;padding:12px 14px}
+.dec .no{border:1.5px solid var(--ink);padding:12px 14px}
+.dec .m{display:none}
+@media (max-width:560px){.dec{grid-template-columns:1fr}.dec .q{grid-row:auto}.dec .arr{justify-content:start;padding-left:4px}.dec .d{display:none}.dec .m{display:inline}}
+</style>
+<section class="sheet" id="network" aria-labelledby="n-h">
+ <p class="kicker">Part II · Procedures</p>
+ <h2 class="sec" id="n-h"><span class="n">5</span>Network Hygiene</h2>
+ <p class="lead">Clean systems stay clean. Sooner or later a client will ask you to help connect their ship's computers, to share a supply ledger or speed up a repair. This section explains why we always refuse (5.1) and exactly what to do when it comes up (5.2).</p>
+ <h3>5.1&nbsp;&nbsp;Why systems stay unnetworked</h3>
+ <div class="ex">
+  <div class="cap"><b>EXHIBIT 7</b>How one infected computer spreads across a network</div>
+  <div class="netfig">
+   <svg viewBox="0 0 340 200" role="img" aria-label="An infected computer, labelled 0, is linked to two computers labelled 1, which are infected next; each then reaches a further computer labelled 2. A separate, unlinked computer is marked safe.">
+    <g fill="none" stroke-width="2">
+     <line x1="52" y1="100" x2="130" y2="50" stroke="var(--redfill)"/>
+     <line x1="52" y1="100" x2="130" y2="150" stroke="var(--redfill)"/>
+     <line x1="130" y1="50" x2="130" y2="150" stroke="var(--redfill)"/>
+     <line x1="148" y1="46" x2="196" y2="36" stroke="var(--redfill)" stroke-dasharray="5 4"/>
+     <line x1="148" y1="154" x2="196" y2="164" stroke="var(--redfill)" stroke-dasharray="5 4"/>
+    </g>
+    <circle cx="40" cy="100" r="18" fill="var(--redfill)"/><text x="40" y="105" text-anchor="middle" font-family="Source Sans 3,Arial" font-weight="700" font-size="15" fill="#fff">0</text>
+    <circle cx="136" cy="48" r="16" fill="var(--redfill)"/><text x="136" y="53" text-anchor="middle" font-family="Source Sans 3,Arial" font-weight="700" font-size="14" fill="#fff">1</text>
+    <circle cx="136" cy="152" r="16" fill="var(--redfill)"/><text x="136" y="157" text-anchor="middle" font-family="Source Sans 3,Arial" font-weight="700" font-size="14" fill="#fff">1</text>
+    <circle cx="212" cy="33" r="15" fill="var(--sheet)" stroke="var(--redfill)" stroke-width="2" stroke-dasharray="4 3"/><text x="212" y="38" text-anchor="middle" font-family="Source Sans 3,Arial" font-weight="700" font-size="14" fill="var(--red)">2</text>
+    <circle cx="212" cy="167" r="15" fill="var(--sheet)" stroke="var(--redfill)" stroke-width="2" stroke-dasharray="4 3"/><text x="212" y="172" text-anchor="middle" font-family="Source Sans 3,Arial" font-weight="700" font-size="14" fill="var(--red)">2</text>
+    <circle cx="298" cy="100" r="18" fill="none" stroke="var(--ink)" stroke-width="2"/><circle cx="298" cy="100" r="12" fill="none" stroke="var(--ink)" stroke-width="2"/>
+    <text x="298" y="136" text-anchor="middle" font-family="Source Sans 3,Arial" font-size="13" fill="var(--ink)">isolated: safe</text>
+   </svg>
+   <div class="facts">
+    <div><b>Unstoppable</b>Modern computers communicate at lightning speed. An infected system immediately spreads its malady to every system it can reach.</div>
+    <div><b>History repeats itself</b>The Cylons laid waste to nearly all of humankind through a single mechanism: computers talking to each other.</div>
+    <div><b>Networking has no undo</b>Once a link is made, the whole system is compromised for good. It is always better to lead with caution than imprudence.</div>
+   </div>
+  </div>
+  <div class="src">Numbers count steps from the first infection. Source: Sundance analysis of the Fall; see the Fleet Risk Audit <a class="xref" href="#audit">§6</a>. Confidence: High.</div>
+ </div>
+ <p>Galactica survived the Fall largely because its computers were never connected, so the Cylons had nothing to exploit. The Fleet's modern ships, built fully networked, were not so fortunate. Our first recommendation to Commander Adama was to make Galactica's choice the rule for every ship <a class="xref" href="#audit">§6</a>.</p>
+ <h3>5.2&nbsp;&nbsp;What to do if networking is proposed</h3>
+ <div class="ex">
+  <div class="cap"><b>EXHIBIT 8</b>The network hygiene decision</div>
+  <div class="dec">
+   <div class="q">Is anyone, including you, considering connecting systems?</div>
+   <div class="arr"><span class="d">yes →</span><span class="m">yes ↓</span></div>
+   <div class="yes"><b>Stop.</b> Take no further action and speak to your supervisor before anything else is done.</div>
+   <div class="arr"><span class="d">no →</span><span class="m">no ↓</span></div>
+   <div class="no"><b>Proceed.</b> All systems go; no report is needed.</div>
+  </div>
+ </div>
+ <ul class="tight">
+  <li><span class="tag req">REQUIRED</span>&nbsp; Never recommend networking a previously isolated system, whatever the efficiency gained.</li>
+  <li><span class="tag req">REQUIRED</span>&nbsp; If you are unsure whether networking has occurred, make a report anyway. When humanity is at stake, it is better to be safe than sorry.</li>
+  <li><span class="tag disc">AT YOUR DISCRETION</span>&nbsp; How you explain the refusal to a client. Offer an analog alternative where you can: paper ledgers, couriers, wired phones.</li>
+ </ul>
+ <div class="notice"><div class="lab">Who to talk to</div><div>Your direct supervisor, or any senior Sundance associate aboard. Record the networking status of every client vessel on Form SC-&#8288;12 <a class="xref" href="#intake">§3.2</a>; a networked ship raises the RTO of the whole engagement.</div></div>
+ <div class="foot"><span>Sundance Consulting · Associate Training Manual · Ref. SC-TM/001</span><span>Section 5</span></div>
+</section>
+
+<!-- ============ 7 AUDIT ============ -->
+<style>
+.rank{font:700 13px/18px var(--sans);white-space:nowrap}
+.rank i{display:inline-block;width:9px;height:9px;margin-right:3px;background:var(--rule)}
+.rank i.f{background:var(--redfill)}
+</style>
+<section class="sheet" id="audit" aria-labelledby="a-h">
+ <p class="kicker">Part III · Casework</p>
+ <h2 class="sec" id="a-h"><span class="n">6</span>Case Study: Fleet Risk Audit</h2>
+ <p class="lead">Part III shows the Code and our procedures in finished work. Each case gives the situation, the substance of our advice, and the lessons a new associate should take from it. The first case is our first engagement with Galactica: an audit of the Fleet's operational risks, delivered to Commander William Adama as a memo.</p>
+ <h3>6.1&nbsp;&nbsp;The situation</h3>
+ <p>Commander Adama asked Sundance to review the risks facing the Fleet in its new situation. We identified three areas where the lack of a formal policy put crew members at avoidable risk, and ranked them in decreasing order of urgency.</p>
+ <div class="ex">
+  <div class="cap"><b>EXHIBIT 9</b>Risk areas identified in the audit, most urgent first</div>
+  <table class="stack">
+   <thead><tr><th style="width:19%">Risk area</th><th style="width:12%">Urgency</th><th>Finding</th><th style="width:34%">Our recommendation</th></tr></thead>
+   <tbody>
+    <tr><td><b>Supply chain inadequacy</b></td><td><span class="rank"><i class="f"></i><i class="f"></i><i class="f"></i></span></td><td>The Fleet has no realistic prospect of resupply. Consumption of food, water, medicine, tylium and munitions will outpace reserves, and shortages are likely to go unnoticed until they become emergencies.</td><td>Effective immediately, every vessel performs a full inventory audit and records all consumables, and all consumption, in one central inventory system.</td></tr>
+    <tr><td><b>Network separation</b></td><td><span class="rank"><i class="f"></i><i class="f"></i><i></i></span></td><td>Galactica survived because its computers were never connected. Modern networked ships opened themselves to Cylon cyber attack.</td><td>Make Galactica's practice formal policy and replace existing digital links with analog options, accepting some loss of efficiency.</td></tr>
+    <tr><td><b>Insider agents</b></td><td><span class="rank"><i class="f"></i><i></i><i></i></span></td><td>The newest Cylons are indistinguishable from humans, and may not know their own nature until activated. One agent in a position of trust could bring down the Fleet.</td><td>No individual should hold unsupervised authority over a system whose failure would endanger a vessel.</td></tr>
+   </tbody>
+  </table>
+  <div class="src">Source: Sundance memo to Commander Adama, Fleet Risk Audit and Recommended Policies. Urgency is the ranking given in the memo.</div>
+ </div>
+ <h3>6.2&nbsp;&nbsp;Lessons for associates</h3>
+ <p>Rank, then recommend. Leading with the most urgent risk tells a busy commander where to spend his first hour.</p>
+ <p>We take our own advice, as the Code requires <a class="xref" href="#code">§2.2</a>. All three recommendations now shape how Sundance itself works: the inventory became the reserves table on Form SC-&#8288;12 <a class="xref" href="#intake">§3.2</a> and the ledgers behind rationing <a class="xref" href="#rationing">§8</a>; network separation became Network Hygiene <a class="xref" href="#network">§5</a>; and the limit on unsupervised authority is why every risky decision in <a class="xref" href="#consolidation">§4</a> passes to a senior partner.</p>
+ <div class="foot"><span>Sundance Consulting · Associate Training Manual · Ref. SC-TM/001</span><span>Section 6</span></div>
+</section>
+
+<!-- ============ 8 OLYMPIC CARRIER ============ -->
+<section class="sheet" id="olympic" aria-labelledby="o-h">
+ <p class="kicker">Part III · Casework</p>
+ <h2 class="sec" id="o-h"><span class="n">7</span>Case Study: The Olympic Carrier Decision</h2>
+ <p class="lead">Some engagements ask us to review a decision after the fact. This case is our review of the order to destroy the civilian liner <i>Olympic Carrier</i>. It teaches the most important habit in analysis: judge the process, not the outcome.</p>
+ <h3>7.1&nbsp;&nbsp;The situation</h3>
+ <p>In the first days after the Fall, Cylon forces found the Fleet every 33 minutes, and the Fleet jumped away each time. When the <i>Olympic Carrier</i> lost contact and later returned, the order was given to destroy it. A radioactive signature was detected aboard only after the order was given.</p>
+ <div class="box"><div class="lab">Our central finding</div><div class="big">We do not claim the outcome was wrong. We claim that leadership aboard Galactica could not have known it was right. The chain that produced the order could not reliably produce a correct result; its output showed luck, not judgment.</div></div>
+ <div class="ex">
+  <div class="cap"><b>EXHIBIT 10</b>Defects in the decision process, with the practice we recommended</div>
+  <table class="stack">
+   <thead><tr><th style="width:22%">Stage</th><th>What happened</th><th style="width:36%">Better practice</th></tr></thead>
+   <tbody>
+    <tr><td><b>Evidence</b></td><td>The order rested on a single uncorroborated claim that Cylons controlled the ship. It is still unknown whether they did, or whether passing natural obstacles disabled its communications.</td><td>Act on a pattern only when a second source supports it.</td></tr>
+    <tr><td><b>Decision makers</b></td><td>The officers had been on duty for roughly five days with no relief, and their earlier actions had shown they were no longer fit to decide.</td><td>Rotate decision makers; never let one exhausted chain hold a lethal order.</td></tr>
+    <tr><td><b>Order of operations</b></td><td>The radiation was detected after the order, not before, so it served only as consolation.</td><td>Gather evidence before the order, not to justify it afterward.</td></tr>
+    <tr><td><b>Alternatives</b></td><td>No alternative was weighed. Vipers could have targeted the FTL drive and withdrawn, buying time and safety to decide.</td><td>Weigh at least one less final option before any irreversible one.</td></tr>
+    <tr><td><b>Authority</b></td><td>It was not settled in advance who had the final say.</td><td>A commander controls his ship's defense, but any action that may kill civilians requires the President's approval.</td></tr>
+   </tbody>
+  </table>
+  <div class="src">Source: Sundance memo to Commander Adama, Decision Procedure regarding the Olympic Carrier. The alternative assumes the task force could locate the FTL drive.</div>
+ </div>
+ <h3>7.2&nbsp;&nbsp;Lessons for associates</h3>
+ <ul class="tight">
+  <li><b>Review the chain, not the people.</b> We analyze such decisions to inform the next one, never to point fingers at the crew.</li>
+  <li><b>One source is not enough.</b> This case is why the consolidation process records an observation as a finding only when a second source supports it <a class="xref" href="#consolidation">§4, step 4</a>.</li>
+  <li><b>Settle authority in advance.</b> The same principle appears in the rationing doctrine, where a floor breach is decided jointly by the President and the Commander <a class="xref" href="#rationing">§8.3</a>.</li>
+ </ul>
+ <p style="font-style:italic">"We do not ask you to accept that the order was wrong, only that the next one not be issued the same way."</p>
+ <div class="foot"><span>Sundance Consulting · Associate Training Manual · Ref. SC-TM/001</span><span>Section 7</span></div>
+</section>
+
+<!-- ============ 9 RATIONING ============ -->
+<style>
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;border:1.5px solid var(--ink);vertical-align:-1px}
+.dot.s{background:var(--ink)}.dot.m{background:linear-gradient(90deg,var(--ink) 50%,transparent 50%)}
+tr.rej td{color:var(--red)}
+.tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 34px;font:14px/18px var(--sans)}
+.tier .m{display:none}
+.tier{display:flex;flex-direction:column;gap:8px}
+.tier .qq{background:var(--tint);color:var(--navy);font-weight:700;text-align:center;padding:12px 6px;position:relative}
+.tier:not(:last-child) .qq::after{content:"no →";position:absolute;left:100%;width:34px;top:50%;transform:translateY(-50%);text-align:center;font-size:11.5px;font-weight:400;color:var(--grey);white-space:nowrap}
+.tier .y{font-size:12px;color:var(--grey);text-align:center}
+.tier .out{padding:10px;text-align:center;flex:1}
+@media (max-width:640px){.tiers{grid-template-columns:1fr;gap:26px}.tier{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,1.4fr);align-items:center}.tier .d{display:none}.tier .m{display:inline}.tier:not(:last-child) .qq::after{content:"no ↓";left:0;width:100%;top:auto;bottom:-21px;transform:none}}
+.bars{display:flex;flex-direction:column;gap:9px;font:13.5px/17px var(--sans);position:relative;padding-bottom:20px}
+.bars .row{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:10px;align-items:center}
+.bars .track{position:relative;height:16px}
+.bars .row>span{position:relative;z-index:1;background:var(--sheet);justify-self:start;padding-right:4px}
+.bars .bar{height:16px;display:flex;align-items:center}
+.bars .bar b{position:absolute;padding-left:6px;white-space:nowrap}
+.bars .grid{position:absolute;left:200px;right:0;top:0;bottom:20px;pointer-events:none}
+.bars .grid span{position:absolute;top:0;bottom:0;border-left:1px dashed var(--grey)}
+.bars .grid span.r{border-left-color:var(--red)}
+.bars .axis{position:absolute;left:200px;right:0;bottom:0;height:18px;border-top:1px solid var(--ink);font-size:11.5px;color:var(--grey)}
+.bars .axis span{position:absolute;top:2px;transform:translateX(-50%)}
+@media (max-width:520px){.bars .row{grid-template-columns:1fr;gap:3px}.bars .grid,.bars .axis{left:0}}
+.rlist{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.rlist>div{display:flex;flex-direction:column;gap:6px;font-size:14.5px;line-height:1.45}
+.rlist .rh{display:flex;align-items:center;gap:8px;font:700 14px/18px var(--sans)}
+.rlist p{display:grid;grid-template-columns:28px minmax(0,1fr);gap:4px}
+.rlist p span:first-child{font:700 13.5px/21px var(--sans);color:var(--navy)}
+.risk{border:2px solid var(--redfill);padding:12px 16px;display:flex;flex-direction:column;gap:8px}
+.risk .lab{color:var(--red)}
+</style>
+<section class="sheet" id="rationing" aria-labelledby="r-h">
+ <p class="kicker">Part III · Casework</p>
+ <h2 class="sec" id="r-h"><span class="n">8</span>Case Study: Fleet Rationing Analysis</h2>
+ <p class="lead">This is the model for every formal recommendation you will write. Sundance prepared it for President Laura Roslin, with copies to Commander Adama and Dr. Sherman Cottle in Sickbay, on Day 16 after the Fall (Ref. SC-&#8288;12/0016). It is condensed here; the structure, exhibits, and recommendations are unchanged.</p>
+ <h3>8.1&nbsp;&nbsp;The problem</h3>
+ <p>The Fleet left the Colonies with only what its ships happened to carry, and none of it can be easily resupplied. Without a shared doctrine, each rationing decision would be made in a crisis, ship by ship. We proposed one doctrine to unify the Fleet.</p>
+ <div class="box">
+  <div class="lab">Executive summary, as delivered</div>
+  <div class="big">Every survivor receives a survival ration that is never earned and never cut. Everything above this minimum goes to the workers and physicians who keep the Fleet alive.</div>
+  <div class="cols">
+   <div><div class="lab">Key findings</div><div><b>1.</b> The Fleet has no resupply and several single points of failure; one sabotage left thousands without water.</div><div><b>2.</b> No single allocation rule meets every criterion (Exhibit 11).</div><div><b>3.</b> Water and food stand at Amber; medicine is at Red, led by antibiotics and blood (Exhibit 13).</div></div>
+   <div><div class="lab">Recommendation</div><div>A three-layer ration (survival minimum, priority layer, locked reserve) that activates in tiers by days of supply remaining (Exhibit 12).</div><div class="lab" style="margin-top:4px">Actions requested</div><div>(a) Approve the doctrine. (b) Order a paper inventory of every ship within the week. (c) Appoint a ration officer aboard each ship.</div></div>
+  </div>
+ </div>
+ <h3>8.2&nbsp;&nbsp;Criteria and options</h3>
+ <p>We scored each rationing option against four criteria: how many lives it protects, whether it keeps the Fleet flying, whether it is fair, and whether it can be run on paper.</p>
+ <div class="ex">
+  <div class="cap"><b>EXHIBIT 11</b>Rationing options scored against the four criteria</div>
+  <div style="overflow-x:auto">
+  <table>
+   <thead><tr><th>Option</th><th class="c">Lives</th><th class="c">Fleet flying</th><th class="c">Fair</th><th class="c">On paper</th></tr></thead>
+   <tbody>
+    <tr><td>A. Equal shares for all (ESA)</td><td class="c"><span class="dot m" role="img" aria-label="mixed"></span></td><td class="c"><span class="dot" role="img" aria-label="weak"></span></td><td class="c"><span class="dot s" role="img" aria-label="strong"></span></td><td class="c"><span class="dot s" role="img" aria-label="strong"></span></td></tr>
+    <tr><td>B. Essential personnel first (EPF)</td><td class="c"><span class="dot" role="img" aria-label="weak"></span></td><td class="c"><span class="dot s" role="img" aria-label="strong"></span></td><td class="c"><span class="dot" role="img" aria-label="weak"></span></td><td class="c"><span class="dot m" role="img" aria-label="mixed"></span></td></tr>
+    <tr><td>C. By medical need (BMN)</td><td class="c"><span class="dot s" role="img" aria-label="strong"></span></td><td class="c"><span class="dot" role="img" aria-label="weak"></span></td><td class="c"><span class="dot m" role="img" aria-label="mixed"></span></td><td class="c"><span class="dot" role="img" aria-label="weak"></span></td></tr>
+    <tr><td>D. Rations for labor (RL)</td><td class="c"><span class="dot" role="img" aria-label="weak"></span></td><td class="c"><span class="dot s" role="img" aria-label="strong"></span></td><td class="c"><span class="dot" role="img" aria-label="weak"></span></td><td class="c"><span class="dot m" role="img" aria-label="mixed"></span></td></tr>
+    <tr class="rej"><td><b>E.</b> <s>Cut prisoners first</s></td><td colspan="4"><b>Rejected.</b> Some organizations would make this choice; our Code holds that every human life has value.</td></tr>
+   </tbody>
+  </table>
+  </div>
+  <div class="src"><span class="dot s"></span> strong &nbsp; <span class="dot m"></span> mixed &nbsp; <span class="dot"></span> weak</div>
+ </div>
+ <h3>8.3&nbsp;&nbsp;The doctrine</h3>
+ <p>Each ship's ration officer runs the decision below for each resource, from that ship's paper ledger. The tier sets how rations are allocated.</p>
+ <div class="ex">
+  <div class="cap"><b>EXHIBIT 12</b>Tier decision, run for each resource from each ship's ledger</div>
+  <div class="tiers">
+   <div class="tier"><div class="qq">60+ days?</div><div class="y"><span class="d">yes ↓</span><span class="m">yes →</span></div><div class="out t-g"><b>GREEN</b><br>Keep ship logs accurate and up to date.</div></div>
+   <div class="tier"><div class="qq">30+ days?</div><div class="y"><span class="d">yes ↓</span><span class="m">yes →</span></div><div class="out t-a"><b>AMBER</b><br>Minimum ration and priority layer; cut non-essential use.</div></div>
+   <div class="tier"><div class="qq">Floor met?</div><div class="y"><span class="d">yes ↓</span><span class="m">yes →</span></div><div class="out t-r"><b>RED</b><br>Minimum ration and essential work only.</div></div>
+   <div class="tier"><div class="qq" style="background:#1B1F24;color:#fff">Floor breached</div><div class="y"><span class="d">↓</span><span class="m">→</span></div><div class="out" style="border:1.5px solid var(--ink)"><b>FLOOR BREACH</b><br>President and Commander decide jointly.</div></div>
+  </div>
+ </div>
+ <h3>8.4&nbsp;&nbsp;Where the Fleet stood</h3>
+ <div class="ex">
+  <div class="cap"><b>EXHIBIT 13</b>Days of supply remaining, by resource, at the time of the report</div>
+  <div class="bars" role="img" aria-label="Bar chart of days of supply. Water about 40, Amber. Food 45 at normal portions, Amber. Blood and plasma 12, Red. Antibiotics 21, Red. Surgical supplies 38, Amber. Pain relief and anesthetics 45, Amber. First-aid stock over 90, Green.">
+   <div class="grid" aria-hidden="true"><span class="r" style="left:33.33%"></span><span style="left:66.67%"></span></div>
+   <div class="row"><span>Water, fleet-wide</span><div class="track"><div class="bar" style="width:44.4%;background:var(--amber)"><b style="left:44.4%">~40</b></div></div></div>
+   <div class="row"><span>Food, normal portions</span><div class="track"><div class="bar" style="width:50%;background:var(--amber)"><b style="left:50%">45</b></div></div></div>
+   <div class="row"><span>Blood and plasma</span><div class="track"><div class="bar" style="width:13.3%;background:var(--redfill)"><b style="left:13.3%">12</b></div></div></div>
+   <div class="row"><span>Antibiotics</span><div class="track"><div class="bar" style="width:23.3%;background:var(--redfill)"><b style="left:23.3%">21</b></div></div></div>
+   <div class="row"><span>Surgical supplies</span><div class="track"><div class="bar" style="width:42.2%;background:var(--amber)"><b style="left:42.2%">38</b></div></div></div>
+   <div class="row"><span>Pain relief, anesthetics</span><div class="track"><div class="bar" style="width:50%;background:var(--amber)"><b style="left:50%">45</b></div></div></div>
+   <div class="row"><span>First-aid stock</span><div class="track"><div class="bar" style="width:100%;background:var(--green)"><b style="left:auto;right:0;color:#fff;padding-right:6px">90+</b></div></div></div>
+   <div class="axis" aria-hidden="true"><span style="left:0;transform:none">0</span><span style="left:33.33%">30</span><span style="left:66.67%">60</span><span style="left:100%;transform:translateX(-100%)">90</span></div>
+  </div>
+  <div class="src">Dashed lines: the Red (30-day) and Green (60-day) thresholds from Exhibit 12. Water: Galactica command briefing (High) and Sundance estimate (Medium). Food: Sundance estimate for 47,958 people (Low until the inventory is complete). Medicine: Sickbay use since the attack (Low).</div>
+ </div>
+ <div class="rlist">
+  <div><div class="rh">Water <span class="tag t-a">AMBER</span></div>
+   <p><span>R1</span><span><b>Floor.</b> Three liters per person per day.</span></p>
+   <p><span>R2</span><span><b>Priority.</b> Ice miners, flight and deck crews, Sickbay, food production.</span></p>
+   <p><span>R3</span><span><b>Forgo washing</b> during a crisis.</span></p>
+   <p><span>R4</span><span><b>No single point of failure.</b> No ship holds more than a third of the Fleet's water.</span></p></div>
+  <div><div class="rh">Food <span class="tag t-a">AMBER</span></div>
+   <p><span>R5</span><span><b>Floor.</b> 1,800 calories a day under Amber; 1,500 under Red.</span></p>
+   <p><span>R6</span><span><b>Priority.</b> Up to 2,800 calories for about 5,000 people in heavy essential work.</span></p>
+   <p><span>R7</span><span><b>Start now.</b> Count first, then cut, with every ration logged on paper.</span></p></div>
+  <div><div class="rh">Medicine <span class="tag t-r">RED</span></div>
+   <p><span>R8</span><span><b>Floor.</b> Basic care for every person, whatever their ship or record.</span></p>
+   <p><span>R9</span><span><b>Priority.</b> By medical need, never rank, as judged by a Sickbay triage board.</span></p>
+   <p><span>R10</span><span><b>Build a bank.</b> Open a Fleet-wide blood donor registry now.</span></p></div>
+ </div>
+ <div class="risk"><div class="lab">Statement of risk to life</div><p>This policy cannot guarantee zero loss of life. If any supply falls below the floor, people will die under every option we weighed, this one included, and under Red medical rationing some patients who could have been saved will not be. In these scenarios, decisions should be made solely by a joint council of the Commander and the President.</p></div>
+ <h3>8.5&nbsp;&nbsp;Lessons for associates</h3>
+ <div class="ex">
+  <div class="cap"><b>EXHIBIT 14</b>How the rationing report carries out the Code and earlier casework</div>
+  <table class="stack">
+   <thead><tr><th style="width:36%">In the report</th><th>Why it is there</th></tr></thead>
+   <tbody>
+    <tr><td>A survival floor that is never earned and never cut</td><td>Life and Spirit: every human deserves to live, regardless of their actions <a class="xref" href="#code">§2.1</a>.</td></tr>
+    <tr><td>Option E struck out, with the reason stated</td><td>We show the client the options we refused, and why.</td></tr>
+    <tr><td>A confidence rating on every source line</td><td>Honest and Valuable Counsel requires uncertain findings to be disclosed <a class="xref" href="#code">§2.2</a>.</td></tr>
+    <tr><td>The Statement of Risk to Life</td><td>Required whenever lives may be lost <a class="xref" href="#code">§2.1</a>.</td></tr>
+    <tr><td>"Count first, then cut," with paper ledgers</td><td>Builds on the inventory recommendation from the Fleet Risk Audit <a class="xref" href="#audit">§6</a> and on Network Hygiene <a class="xref" href="#network">§5</a>.</td></tr>
+    <tr><td>Joint decision on a floor breach</td><td>Settles authority in advance, the lesson of the Olympic Carrier <a class="xref" href="#olympic">§7</a>.</td></tr>
+   </tbody>
+  </table>
+ </div>
+ <div class="sign"><span>Respectfully submitted,</span><span class="who">Gibraltar Skymoss</span><span class="role">Senior Analyst, Logistics Analysis Practice, Sundance Consulting</span></div>
+ <div class="foot"><span>Sundance Consulting · Associate Training Manual · Ref. SC-TM/001</span><span>Section 8</span></div>
+</section>
+
+<!-- ============ AFTERWORD ============ -->
+<style>
+.after .close{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;padding:18px 0 4px;border-top:1px solid var(--rule)}
+.after .close img{width:76px;height:76px}
+.after .close .fly{font:italic 600 22px/1.2 var(--serif);color:var(--navy)}
+.after .close .motto{font:700 14px/18px var(--sans);letter-spacing:.5px}
+</style>
+<section class="sheet after" id="afterword" aria-labelledby="af-h">
+ <p class="kicker">Closing</p>
+ <h2 class="sec" id="af-h">Afterword: The Standing Choice</h2>
+ <p>You have now seen what Sundance stands for, how we work, and what our work looks like when it reaches a client. Part I gave you the Code and the language of the firm. Part II gave you the procedures you will carry out on your own. Part III showed how those two parts become advice that a commander or a president can act on.</p>
+ <p>Nothing in this manual can make your choices for you. Clients will push for speed, for certainty, for a connection that would save a day's work. In those moments, go back to the three questions underneath everything you have read: <b>Does this keep every person alive? Would I take this advice myself? Is this the choice I make today?</b></p>
+ <p>Whatever you once were, you are defined by what you choose to align yourself with now. We are glad you chose us, and we will ask you to choose again tomorrow.</p>
+ <div class="notice"><div class="lab">Where to go next</div><div><b>Questions about procedure:</b> your direct supervisor. <b>Records and courier questions:</b> the nearest Sundance records office. <b>Anything that raises RTO, any LC, any CCR:</b> a senior partner, at once. <b>Everything else:</b> the nearest Sundance HR office.</div></div>
+ <div class="close">
+  <img src="sundance-logo.png" alt="">
+  <div class="fly">Fly safe,</div>
+  <div class="sans" style="color:var(--grey)">your friends at Sundance Consulting</div>
+  <div class="motto">We hold the light high, so that it does not happen again.</div>
+ </div>
+ <div class="foot"><span>Sundance Consulting · Associate Training Manual · Ref. SC-TM/001</span><span>Afterword</span></div>
+</section>
+
+<!-- ============ APPENDIX ============ -->
+<style>
+.todo{background:light-dark(#FFF6DB,#3A3218);border-left:3px solid var(--amber);padding:8px 12px;font:14px/19px var(--sans)}
+</style>
+<section class="sheet" id="appendix" aria-labelledby="ap-h">
+ <p class="kicker">Appendix</p>
+ <h2 class="sec" id="ap-h">Appendix: AI Acknowledgement</h2>
+ <p>I would like to acknowledge the use of Claude, a language model developed by Anthropic, in the preparation of this manual. Claude was used in the following ways: organizing my earlier assignments into a single manual, drafting the connecting material, and helping in designing and coding this website.</p>
+ <p>The Sundance mark was generated with ChatGPT, a language model developed by OpenAI, for an earlier assignment.</p> 
+ <div class="foot"><span>Robby Lawrence · ENGL 360 · Fall 2026</span><span>Appendix</span></div>
+</section>
+</main>
+</div>
+
+<script>
+{
+ const links=[...document.querySelectorAll('.toc a')];
+ const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+ const spy=new IntersectionObserver(es=>{
+  for(const e of es){ if(e.isIntersecting){ links.forEach(a=>a.classList.remove('on')); const a=map.get(e.target.id); if(a) a.classList.add('on'); } }
+ },{rootMargin:'-20% 0px -70% 0px'});
+ document.querySelectorAll('section.sheet[id]').forEach(s=>spy.observe(s));
+}
+</script>
+</body>
+</html>
