@@ -1,0 +1,12 @@
+{{/* Loads the German trainer's styles, data, and the page's activity script.
+     Front matter: activity = "konjugator" (assets/js/deutsch/<activity>.js)
+     and data = ["verbs", ...] (files in data/deutsch/ to embed). */}}
+{{ $css := resources.Get "deutsch/deutsch.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{ range .Params.data }}
+  <script type="application/json" id="de-{{ . }}">{{ index site.Data.deutsch . | jsonify | safeJS }}</script>
+{{ end }}
+{{ with .Params.activity }}
+  {{ $js := resources.Get (printf "js/deutsch/%s.js" .) | js.Build (dict "minify" hugo.IsProduction "target" "es2022") | fingerprint }}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{ end }}

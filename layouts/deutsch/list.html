@@ -1,0 +1,16 @@
+{{ define "main" }}
+<article class="post de-page">
+  <h1 class="post-title">{{ .Title }}</h1>
+  <div class="post-content">{{ .Content }}</div>
+  <nav class="de-hub">
+    {{ range .Pages.ByWeight }}
+      <a href="{{ .RelPermalink }}">
+        <strong>{{ .Title }}</strong>
+        <p>{{ .Description }}</p>
+        <p data-progress="{{ .Params.activity }}"></p>
+      </a>
+    {{ end }}
+  </nav>
+  {{ partial "deutsch-app.html" . }}
+</article>
+{{ end }}

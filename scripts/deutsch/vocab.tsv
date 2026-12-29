@@ -1,0 +1,313 @@
+# topic	de	en	[article	plural]  (nouns have article + plural; "-" = no plural)
+people	Mann	man	der	Männer
+people	Frau	woman, wife	die	Frauen
+people	Kind	child	das	Kinder
+people	Junge	boy	der	Jungen
+people	Mädchen	girl	das	Mädchen
+people	Freund	friend (male), boyfriend	der	Freunde
+people	Freundin	friend (female), girlfriend	die	Freundinnen
+people	Mutter	mother	die	Mütter
+people	Vater	father	der	Väter
+people	Eltern	parents	die	pl
+people	Bruder	brother	der	Brüder
+people	Schwester	sister	die	Schwestern
+people	Sohn	son	der	Söhne
+people	Tochter	daughter	die	Töchter
+people	Großmutter	grandmother	die	Großmütter
+people	Großvater	grandfather	der	Großväter
+people	Onkel	uncle	der	Onkel
+people	Tante	aunt	die	Tanten
+people	Nachbar	neighbor	der	Nachbarn
+people	Kollege	colleague	der	Kollegen
+people	Chef	boss	der	Chefs
+people	Arzt	doctor	der	Ärzte
+people	Lehrer	teacher	der	Lehrer
+people	Mensch	person, human	der	Menschen
+people	Leute	people	die	pl
+home	Haus	house	das	Häuser
+home	Wohnung	apartment	die	Wohnungen
+home	Zimmer	room	das	Zimmer
+home	Küche	kitchen	die	Küchen
+home	Bad	bathroom	das	Bäder
+home	Schlafzimmer	bedroom	das	Schlafzimmer
+home	Tür	door	die	Türen
+home	Fenster	window	das	Fenster
+home	Tisch	table	der	Tische
+home	Stuhl	chair	der	Stühle
+home	Bett	bed	das	Betten
+home	Schrank	cupboard, wardrobe	der	Schränke
+home	Lampe	lamp	die	Lampen
+home	Boden	floor, ground	der	Böden
+home	Wand	wall	die	Wände
+home	Treppe	stairs	die	Treppen
+home	Schlüssel	key	der	Schlüssel
+home	Garten	garden	der	Gärten
+home	Dach	roof	das	Dächer
+home	Kühlschrank	refrigerator	der	Kühlschränke
+food	Essen	food, meal	das	-
+food	Brot	bread	das	Brote
+food	Brötchen	bread roll	das	Brötchen
+food	Butter	butter	die	-
+food	Käse	cheese	der	-
+food	Wurst	sausage	die	Würste
+food	Fleisch	meat	das	-
+food	Fisch	fish	der	Fische
+food	Ei	egg	das	Eier
+food	Apfel	apple	der	Äpfel
+food	Kartoffel	potato	die	Kartoffeln
+food	Gemüse	vegetables	das	-
+food	Obst	fruit	das	-
+food	Zucker	sugar	der	-
+food	Salz	salt	das	-
+food	Kaffee	coffee	der	-
+food	Tee	tea	der	Tees
+food	Wasser	water	das	-
+food	Milch	milk	die	-
+food	Bier	beer	das	Biere
+food	Wein	wine	der	Weine
+food	Saft	juice	der	Säfte
+food	Frühstück	breakfast	das	-
+food	Mittagessen	lunch	das	-
+food	Abendessen	dinner	das	-
+food	Rechnung	bill, invoice	die	Rechnungen
+food	Glas	glass	das	Gläser
+food	Tasse	cup	die	Tassen
+food	Teller	plate	der	Teller
+food	Messer	knife	das	Messer
+food	Gabel	fork	die	Gabeln
+food	Löffel	spoon	der	Löffel
+town	Stadt	city, town	die	Städte
+town	Straße	street	die	Straßen
+town	Platz	square, place, space	der	Plätze
+town	Bahnhof	train station	der	Bahnhöfe
+town	Flughafen	airport	der	Flughäfen
+town	Haltestelle	(bus/tram) stop	die	Haltestellen
+town	Geschäft	shop, business	das	Geschäfte
+town	Laden	shop	der	Läden
+town	Supermarkt	supermarket	der	Supermärkte
+town	Bank	bank	die	Banken
+town	Apotheke	pharmacy	die	Apotheken
+town	Krankenhaus	hospital	das	Krankenhäuser
+town	Kirche	church	die	Kirchen
+town	Schule	school	die	Schulen
+town	Universität	university	die	Universitäten
+town	Brücke	bridge	die	Brücken
+town	Ecke	corner	die	Ecken
+town	Ampel	traffic light	die	Ampeln
+town	Kreuzung	intersection	die	Kreuzungen
+town	Rathaus	town hall	das	Rathäuser
+travel	Zug	train	der	Züge
+travel	Bus	bus	der	Busse
+travel	Auto	car	das	Autos
+travel	Fahrrad	bicycle	das	Fahrräder
+travel	Flugzeug	airplane	das	Flugzeuge
+travel	Schiff	ship	das	Schiffe
+travel	Fahrkarte	ticket (travel)	die	Fahrkarten
+travel	Gleis	platform, track	das	Gleise
+travel	Koffer	suitcase	der	Koffer
+travel	Reise	trip, journey	die	Reisen
+travel	Urlaub	vacation	der	Urlaube
+travel	Hotel	hotel	das	Hotels
+travel	Pass	passport	der	Pässe
+travel	Karte	map, card, ticket	die	Karten
+travel	Weg	way, path	der	Wege
+travel	Ausgang	exit	der	Ausgänge
+travel	Eingang	entrance	der	Eingänge
+travel	Verspätung	delay	die	Verspätungen
+time	Tag	day	der	Tage
+time	Woche	week	die	Wochen
+time	Monat	month	der	Monate
+time	Jahr	year	das	Jahre
+time	Stunde	hour, lesson	die	Stunden
+time	Minute	minute	die	Minuten
+time	Uhr	clock, o'clock	die	Uhren
+time	Zeit	time	die	Zeiten
+time	Morgen	morning	der	Morgen
+time	Abend	evening	der	Abende
+time	Nacht	night	die	Nächte
+time	Wochenende	weekend	das	Wochenenden
+time	Geburtstag	birthday	der	Geburtstage
+time	Termin	appointment	der	Termine
+time	Anfang	beginning	der	Anfänge
+time	Ende	end	das	Enden
+time	heute	today
+time	morgen	tomorrow
+time	gestern	yesterday
+time	jetzt	now
+time	bald	soon
+time	immer	always
+time	nie	never
+time	oft	often
+time	manchmal	sometimes
+time	schon	already
+time	noch	still, yet
+time	später	later
+time	früh	early
+time	spät	late
+nature	Wetter	weather	das	-
+nature	Sonne	sun	die	Sonnen
+nature	Regen	rain	der	-
+nature	Schnee	snow	der	-
+nature	Wind	wind	der	Winde
+nature	Himmel	sky	der	-
+nature	Meer	sea	das	Meere
+nature	See	lake	der	Seen
+nature	Fluss	river	der	Flüsse
+nature	Berg	mountain	der	Berge
+nature	Wald	forest	der	Wälder
+nature	Baum	tree	der	Bäume
+nature	Blume	flower	die	Blumen
+nature	Tier	animal	das	Tiere
+nature	Hund	dog	der	Hunde
+nature	Katze	cat	die	Katzen
+nature	Vogel	bird	der	Vögel
+nature	Pferd	horse	das	Pferde
+nature	Welt	world	die	Welten
+nature	Luft	air	die	-
+body	Kopf	head	der	Köpfe
+body	Auge	eye	das	Augen
+body	Ohr	ear	das	Ohren
+body	Nase	nose	die	Nasen
+body	Mund	mouth	der	Münder
+body	Zahn	tooth	der	Zähne
+body	Hand	hand	die	Hände
+body	Arm	arm	der	Arme
+body	Bein	leg	das	Beine
+body	Fuß	foot	der	Füße
+body	Haar	hair	das	Haare
+body	Herz	heart	das	Herzen
+body	Rücken	back	der	Rücken
+body	Bauch	belly, stomach	der	Bäuche
+body	Gesicht	face	das	Gesichter
+work	Arbeit	work, job	die	Arbeiten
+work	Beruf	profession	der	Berufe
+work	Büro	office	das	Büros
+work	Firma	company	die	Firmen
+work	Geld	money	das	-
+work	Preis	price, prize	der	Preise
+work	Frage	question	die	Fragen
+work	Antwort	answer	die	Antworten
+work	Problem	problem	das	Probleme
+work	Idee	idea	die	Ideen
+work	Brief	letter	der	Briefe
+work	Buch	book	das	Bücher
+work	Zeitung	newspaper	die	Zeitungen
+work	Handy	mobile phone	das	Handys
+work	Computer	computer	der	Computer
+work	Sprache	language	die	Sprachen
+work	Wort	word	das	Wörter
+work	Satz	sentence	der	Sätze
+work	Name	name	der	Namen
+work	Nummer	number	die	Nummern
+work	Seite	page, side	die	Seiten
+work	Teil	part	der	Teile
+work	Sache	thing, matter	die	Sachen
+work	Ding	thing	das	Dinge
+clothes	Kleidung	clothing	die	-
+clothes	Hose	trousers	die	Hosen
+clothes	Hemd	shirt	das	Hemden
+clothes	Kleid	dress	das	Kleider
+clothes	Jacke	jacket	die	Jacken
+clothes	Mantel	coat	der	Mäntel
+clothes	Schuh	shoe	der	Schuhe
+clothes	Hut	hat	der	Hüte
+clothes	Tasche	bag, pocket	die	Taschen
+clothes	Brille	glasses	die	Brillen
+adj	gut	good
+adj	schlecht	bad
+adj	groß	big, tall
+adj	klein	small
+adj	alt	old
+adj	neu	new
+adj	jung	young
+adj	lang	long
+adj	kurz	short
+adj	schnell	fast
+adj	langsam	slow
+adj	schön	beautiful, nice
+adj	hässlich	ugly
+adj	teuer	expensive
+adj	billig	cheap
+adj	warm	warm
+adj	kalt	cold
+adj	heiß	hot
+adj	leicht	easy, light
+adj	schwer	difficult, heavy
+adj	einfach	simple
+adj	richtig	correct, right
+adj	falsch	wrong
+adj	wichtig	important
+adj	müde	tired
+adj	krank	sick
+adj	gesund	healthy
+adj	glücklich	happy
+adj	traurig	sad
+adj	froh	glad
+adj	böse	angry, evil
+adj	nett	nice, kind
+adj	freundlich	friendly
+adj	lustig	funny
+adj	langweilig	boring
+adj	interessant	interesting
+adj	voll	full
+adj	leer	empty
+adj	offen	open
+adj	geschlossen	closed
+adj	sauber	clean
+adj	schmutzig	dirty
+adj	laut	loud
+adj	leise	quiet
+adj	hell	bright, light
+adj	dunkel	dark
+adj	nah	near
+adj	weit	far, wide
+adj	fertig	finished, ready
+adj	frei	free
+adj	besetzt	occupied, taken
+adj	möglich	possible
+adj	sicher	sure, safe
+adj	ganz	whole, quite
+adj	genug	enough
+adj	wenig	little, few
+adj	viel	much, a lot
+adj	letzte	last
+adj	nächste	next
+adj	bereit	ready
+adj	satt	full (after eating)
+adj	hungrig	hungry
+adj	durstig	thirsty
+small	vielleicht	maybe
+small	wirklich	really
+small	sehr	very
+small	zu	too
+small	auch	also
+small	nur	only
+small	fast	almost
+small	gern	gladly, like to
+small	leider	unfortunately
+small	zusammen	together
+small	allein	alone
+small	wieder	again
+small	hier	here
+small	dort	there
+small	überall	everywhere
+small	links	left
+small	rechts	right
+small	geradeaus	straight ahead
+small	oben	up, above
+small	unten	down, below
+small	draußen	outside
+small	drinnen	inside
+small	vielen Dank	thank you very much
+small	bitte	please, you're welcome
+small	Entschuldigung	excuse me, sorry
+small	trotzdem	nevertheless
+small	deshalb	therefore
+small	ungefähr	approximately
+small	sofort	immediately
+small	plötzlich	suddenly
+small	eigentlich	actually
+small	natürlich	of course
+small	genau	exactly
+small	ziemlich	fairly, rather
+small	besonders	especially

@@ -1,0 +1,802 @@
+/* German trainer (/deutsch/). Built on the Terminal theme's variables. */
+
+.de-page {
+  --de-ok: #7fd18b;
+  --de-bad: #ff8a7a;
+  --de-almost: #f0c060;
+  --de-dim: color-mix(in srgb, var(--foreground) 60%, transparent);
+  --de-line: color-mix(in srgb, var(--foreground) 22%, transparent);
+  --de-soft: color-mix(in srgb, var(--foreground) 6%, transparent);
+}
+
+.de-crumbs {
+  font-size: 0.85rem;
+  color: var(--de-dim);
+}
+
+.de-app {
+  margin-top: 1.5rem;
+}
+
+.de-app button {
+  border-width: 1px;
+  padding: 6px 14px;
+  font-weight: normal;
+}
+
+.de-app h2,
+.de-app h3 {
+  margin: 0;
+}
+
+/* ── Hub ───────────────────────────────────────────── */
+
+.de-hub {
+  display: grid;
+  gap: 16px;
+  margin-top: 1.5rem;
+}
+
+.de-hub a {
+  display: block;
+  padding: 18px 20px;
+  border: 1px solid var(--de-line);
+  text-decoration: none;
+  color: var(--foreground);
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.de-hub a:hover,
+.de-hub a:focus-visible {
+  border-color: var(--accent);
+  background: var(--de-soft);
+}
+
+.de-hub strong {
+  color: var(--accent);
+  font-size: 1.15rem;
+}
+
+.de-hub p {
+  margin: 6px 0 0;
+}
+
+.de-hub [data-progress] {
+  color: var(--de-dim);
+  font-size: 0.85rem;
+}
+
+/* ── Shared controls ───────────────────────────────── */
+
+.de-controls {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 1.25rem;
+}
+
+.de-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  border-bottom: 1px solid var(--de-line);
+}
+
+.de-app .de-tabs button {
+  border: none;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  color: var(--de-dim);
+  padding: 8px 16px;
+}
+
+.de-app .de-tabs button[aria-selected="true"] {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.de-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.de-label {
+  font-size: 0.8rem;
+  color: var(--de-dim);
+  min-width: 5.5em;
+}
+
+.de-app .de-chip {
+  font-size: 0.8rem;
+  padding: 3px 10px;
+  border-color: var(--de-line);
+  color: var(--de-dim);
+}
+
+.de-app .de-chip[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--background);
+  background: var(--accent);
+}
+
+.de-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 1rem;
+}
+
+.de-app .de-btn.primary {
+  background: var(--accent);
+  color: var(--background);
+}
+
+.de-app .de-btn.primary:hover {
+  background: color-mix(in srgb, var(--accent) 85%, white);
+}
+
+.de-app .de-btn.subtle {
+  border-color: var(--de-line);
+  color: var(--de-dim);
+}
+
+.de-app .de-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.de-app input.ok {
+  border-color: var(--de-ok);
+  color: var(--de-ok);
+}
+
+.de-app input.bad {
+  border-color: var(--de-bad);
+  color: var(--de-bad);
+  text-decoration: line-through;
+}
+
+.de-app input.almost {
+  border-color: var(--de-almost);
+  color: var(--de-almost);
+}
+
+.de-hint {
+  color: var(--de-dim);
+  font-size: 0.8rem;
+}
+
+.de-big-input {
+  width: 100%;
+  font-size: 1.25rem;
+  padding: 12px 14px;
+}
+
+/* Umlaut keys, placed next to whatever the user is typing into. */
+.de-umlauts {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.de-app .de-umlauts button {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  font-size: 1.05rem;
+}
+
+.de-rapid .de-umlauts,
+.voc-card .de-umlauts {
+  margin-top: 10px;
+}
+
+.dive-actions .de-umlauts {
+  margin-right: auto;
+}
+
+.de-app .dive-actions .de-umlauts button {
+  color: #f2f6fa;
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+/* ── Konjugator ────────────────────────────────────── */
+
+.de-picker {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.de-picker input {
+  flex: 1 1 200px;
+  padding: 6px 10px;
+}
+
+.de-verb-head {
+  margin: 1.5rem 0 1rem;
+}
+
+.de-verb-head h2 {
+  font-size: 2rem;
+  color: var(--accent);
+}
+
+.de-verb-head p {
+  margin: 4px 0 0;
+  color: var(--de-dim);
+}
+
+.de-tag {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 0 8px;
+  font-size: 0.75rem;
+  border: 1px solid var(--de-line);
+}
+
+.de-tenses {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  gap: 14px;
+}
+
+.de-tense {
+  border: 1px solid var(--de-line);
+  padding: 12px 14px 8px;
+}
+
+.de-tense h3 {
+  font-size: 0.85rem;
+  color: var(--accent);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.de-row {
+  display: grid;
+  grid-template-columns: 5.5em 1fr;
+  align-items: start;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.de-person {
+  color: var(--de-dim);
+  font-size: 0.85rem;
+  padding-top: 6px;
+}
+
+.de-cell input {
+  width: 100%;
+  padding: 4px 8px;
+}
+
+.de-note {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--de-ok);
+  min-height: 0;
+}
+
+.de-cell input.bad + .de-note {
+  color: var(--de-bad);
+}
+
+.de-score {
+  margin: 1rem 0 0;
+  color: var(--de-dim);
+  min-height: 1.5em;
+}
+
+.de-rapid {
+  max-width: 460px;
+  margin: 2rem auto 0;
+  text-align: center;
+}
+
+.de-rapid-meta {
+  color: var(--de-dim);
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.de-rapid-prompt {
+  font-size: 1.6rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.de-rapid-prompt strong {
+  color: var(--accent);
+}
+
+.de-rapid-prompt .de-person {
+  font-size: inherit;
+}
+
+.de-rapid .de-big-input {
+  text-align: center;
+}
+
+.de-feedback {
+  min-height: 1.6em;
+  margin: 0.75rem 0 0;
+}
+
+.de-feedback.ok {
+  color: var(--de-ok);
+}
+
+.de-feedback.bad {
+  color: var(--de-bad);
+}
+
+.de-rapid-foot {
+  color: var(--de-dim);
+  font-size: 0.8rem;
+}
+
+.de-empty {
+  text-align: center;
+  color: var(--de-dim);
+  margin-top: 2rem;
+}
+
+.de-empty .de-actions,
+.de-empty button {
+  margin: 0 auto;
+}
+
+/* ── Wortschatz ────────────────────────────────────── */
+
+.voc-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 24px;
+  color: var(--de-dim);
+  font-size: 0.9rem;
+}
+
+.voc-stats strong {
+  color: var(--foreground);
+  font-size: 1.3rem;
+}
+
+.voc-meter {
+  display: flex;
+  height: 6px;
+  margin: 10px 0 1.5rem;
+  background: var(--de-soft);
+}
+
+.voc-meter .known {
+  background: var(--de-ok);
+}
+
+.voc-meter .learning {
+  background: var(--accent);
+}
+
+.voc-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--de-dim);
+  font-size: 0.85rem;
+}
+
+.voc-card {
+  max-width: 520px;
+  margin: 1.5rem auto 0;
+  padding: 28px 24px;
+  border: 1px solid var(--de-line);
+  text-align: center;
+}
+
+.voc-card .de-actions {
+  justify-content: center;
+}
+
+.voc-topic {
+  margin: 0 0 0.5rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--de-dim);
+}
+
+.voc-prompt {
+  font-size: 1.6rem;
+  margin: 0 0 1.25rem;
+  color: var(--accent);
+}
+
+.voc-prompt.small {
+  font-size: 1.2rem;
+  color: var(--foreground);
+  margin: 1rem 0 0.25rem;
+}
+
+.voc-card .de-big-input {
+  text-align: center;
+}
+
+.voc-feedback {
+  min-height: 4.5em;
+}
+
+.voc-answer {
+  margin: 0.9rem 0 0;
+  font-size: 1.1rem;
+}
+
+.voc-answer.ok {
+  color: var(--de-ok);
+}
+
+.voc-answer.bad {
+  color: var(--de-bad);
+}
+
+.voc-answer.almost {
+  color: var(--de-almost);
+}
+
+.voc-extra {
+  margin: 0.25rem 0 0;
+  color: var(--de-dim);
+  font-size: 0.85rem;
+}
+
+.voc-card.done h2 {
+  color: var(--accent);
+}
+
+/* ── Tauchgang ─────────────────────────────────────── */
+
+.dive {
+  position: relative;
+  height: clamp(540px, 80vh, 700px);
+  overflow: hidden;
+  border: 1px solid var(--de-line);
+  background: #0c2f57;
+  color: #f2f6fa;
+}
+
+.dive-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.dive-hud {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 14px;
+  pointer-events: none;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.dive-hud[hidden] {
+  display: none;
+}
+
+.dive-depth {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: bold;
+  font-variant-numeric: tabular-nums;
+}
+
+.dive-zone {
+  display: block;
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+.dive-hud-right {
+  display: grid;
+  justify-items: end;
+  gap: 6px;
+}
+
+.dive-o2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+}
+
+.dive-o2-track {
+  width: 140px;
+  height: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.dive-o2-fill {
+  display: block;
+  height: 100%;
+  background: #7fd8f0;
+  transition: width 0.25s linear;
+}
+
+.dive-o2.low .dive-o2-fill {
+  background: #ff6b5a;
+  animation: dive-pulse 0.8s ease-in-out infinite;
+}
+
+@keyframes dive-pulse {
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.dive-streak {
+  font-size: 0.8rem;
+  color: var(--accent);
+  min-height: 1em;
+}
+
+.dive-banner {
+  position: absolute;
+  top: 34%;
+  left: 50%;
+  transform: translate(-50%, 0);
+  text-align: center;
+  pointer-events: none;
+  opacity: 0;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.8);
+  width: 90%;
+}
+
+.dive-banner strong {
+  display: block;
+  font-size: 1.3rem;
+  color: var(--accent);
+}
+
+.dive-banner span {
+  font-size: 0.85rem;
+}
+
+.dive-banner.show {
+  animation: dive-banner 3.2s ease-out;
+}
+
+@keyframes dive-banner {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 10px);
+  }
+  12%,
+  75% {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.dive-panel {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  max-height: 62%;
+  overflow-y: auto;
+  padding: 16px 18px;
+  background: rgba(6, 14, 26, 0.78);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.dive-panel.intro {
+  top: auto;
+}
+
+.dive-panel h2 {
+  color: var(--accent);
+  margin: 0 0 0.5rem;
+}
+
+.dive-panel p {
+  margin: 0 0 0.5rem;
+}
+
+.dive-zones {
+  margin: 0.5rem 0 1rem;
+  padding-left: 1.2em;
+  font-size: 0.85rem;
+}
+
+.dive-zones strong {
+  color: var(--accent);
+}
+
+.dive-best {
+  color: var(--accent);
+}
+
+.dive-direction {
+  font-size: 0.8rem;
+  opacity: 0.75;
+}
+
+.dive-prompt {
+  font-size: 1.25rem;
+  line-height: 1.6;
+}
+
+.dive-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 8px;
+}
+
+.de-app .dive-option {
+  justify-content: flex-start;
+  text-align: left;
+  gap: 10px;
+  color: #f2f6fa;
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.dive-option kbd {
+  font-size: 0.7rem;
+  opacity: 0.6;
+  border: 1px solid currentColor;
+  padding: 0 5px;
+}
+
+.de-app .dive-option.ok {
+  border-color: var(--de-ok);
+  color: var(--de-ok);
+}
+
+.de-app .dive-option.bad {
+  border-color: var(--de-bad);
+  color: var(--de-bad);
+}
+
+.de-app .dive-option:disabled {
+  cursor: default;
+}
+
+.de-app .dive-gap {
+  display: inline-block;
+  width: auto;
+  margin: 0 6px;
+  padding: 2px 8px;
+  font-size: inherit;
+  color: #f2f6fa;
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.de-app .dive-text {
+  width: 100%;
+  font-size: 1.1rem;
+  color: #f2f6fa;
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.dive-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-height: 44px;
+  padding: 6px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+  margin-bottom: 10px;
+}
+
+.dive-line.ok {
+  border-color: var(--de-ok);
+}
+
+.dive-line.bad {
+  border-color: var(--de-bad);
+}
+
+.dive-line-hint {
+  opacity: 0.5;
+  font-size: 0.85rem;
+  align-self: center;
+}
+
+.dive-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.de-app .dive-tile {
+  padding: 4px 10px;
+  color: #f2f6fa;
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.de-app .dive-tile.placed {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.de-app .dive-tile:disabled {
+  opacity: 0.2;
+}
+
+.dive-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.dive-feedback {
+  margin: 10px 0 0;
+  font-size: 1.05rem;
+}
+
+.dive-feedback.ok {
+  color: var(--de-ok);
+}
+
+.dive-feedback.bad {
+  color: var(--de-bad);
+}
+
+.dive-feedback .dive-label {
+  opacity: 0.7;
+}
+
+.dive-review ul {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 1rem;
+  font-size: 0.9rem;
+}
+
+.dive-review li {
+  padding: 4px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dive-review li span {
+  display: block;
+  opacity: 0.7;
+}
+
+@media (max-width: 600px) {
+  .dive-o2-track {
+    width: 90px;
+  }
+
+  .dive-prompt {
+    font-size: 1.1rem;
+  }
+
+  .de-row {
+    grid-template-columns: 4.8em 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dive-o2.low .dive-o2-fill {
+    animation: none;
+  }
+}
+
+.dive-actions.start {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}

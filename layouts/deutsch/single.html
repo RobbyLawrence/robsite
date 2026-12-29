@@ -1,0 +1,11 @@
+{{ define "main" }}
+<article class="post de-page">
+  <nav class="de-crumbs"><a href="{{ .Parent.RelPermalink }}">Deutsch</a> / {{ .Title }}</nav>
+  <h1 class="post-title">{{ .Title }}</h1>
+  <div class="post-content">{{ .Content }}</div>
+  <div id="de-app" class="de-app">
+    <noscript>This activity needs JavaScript.</noscript>
+  </div>
+  {{ partial "deutsch-app.html" . }}
+</article>
+{{ end }}

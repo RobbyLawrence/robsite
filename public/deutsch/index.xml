@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Deutsch on Robby Lawrence</title>
+    <link>http://localhost:1313/deutsch/</link>
+    <description>Recent content in Deutsch on Robby Lawrence</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/deutsch/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Konjugator</title>
+      <link>http://localhost:1313/deutsch/konjugator/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/deutsch/konjugator/</guid>
+      <description>&lt;p&gt;Type each form and press Enter. You can type umlauts as &lt;em&gt;ae&lt;/em&gt;, &lt;em&gt;oe&lt;/em&gt;, &lt;em&gt;ue&lt;/em&gt; and ß as &lt;em&gt;ss&lt;/em&gt;, or use the buttons. Forms you miss collect under &lt;strong&gt;Weak spots&lt;/strong&gt;, and missed verbs come back in Wortschatz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tauchgang</title>
+      <link>http://localhost:1313/deutsch/tauchgang/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/deutsch/tauchgang/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Wortschatz</title>
+      <link>http://localhost:1313/deutsch/wortschatz/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/deutsch/wortschatz/</guid>
+      <description>&lt;p&gt;Nouns need their article: type &lt;em&gt;der Tisch&lt;/em&gt;, not just &lt;em&gt;Tisch&lt;/em&gt;.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
